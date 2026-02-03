@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="apiAuto2">
+
+    <test name="GorestTest">
+        <classes>
+            <class name="apiAuto2.GorestTest" />
+        </classes>
+    </test>
+
+</suite>

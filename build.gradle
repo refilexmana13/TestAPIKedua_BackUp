@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+    id ("io.qameta.allure") version "3.0.1"
+}
+
+group = 'org.Refi'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation group: 'io.rest-assured', name: 'rest-assured', version: '6.0.0'
+    testImplementation group: 'org.testng', name: 'testng', version: '7.11.0'
+    testImplementation group: 'org.json', name: 'json', version: '20251224'
+    testImplementation group: 'io.rest-assured', name: 'json-schema-validator', version: '6.0.0'
+}
+
+test {
+    useTestNG{
+        suites "src/test/resources/testng.xml"
+    }
+    testLogging {
+        events "PASSED", "FAILED", "SKIPPED"
+    }
+}
