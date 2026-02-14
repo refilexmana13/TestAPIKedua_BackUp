@@ -49,7 +49,7 @@ public class GorestTest {
         RestAssured.baseURI = "https://gorest.co.in";
 
         String valueNama = "Shanks";
-        String valueEmail = "shankstesting@yopmail.com";
+        String valueEmail = "shanks_" + System.currentTimeMillis() + "@yopmail.com";
         String valueGender = "male";
         String valueStatus = "Active";
 
@@ -80,7 +80,7 @@ public class GorestTest {
 
         //inisialisasi data yang akan diupdate
         int userId = 83394091;
-        String newName = "Monkey D Luffy";
+        String newName = "Luffy_" + System.currentTimeMillis();
 
         // GET data lama
         Response response = given()
@@ -125,8 +125,8 @@ public class GorestTest {
         RestAssured.baseURI = "https://gorest.co.in/";
 
         //inisialisasi data yang akan diupdate
-        int userId = 8336327;
-        String newEmail = "silvytestingdwr@yopmail.com";
+        int userId = 8369724;
+        String newEmail = "Tester_" + System.currentTimeMillis() + "@yopmail.com";
 
         // GET data lama
         Response response = given()
